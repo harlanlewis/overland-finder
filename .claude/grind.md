@@ -28,10 +28,4 @@
 Wrong beats missing: fix entries that state something false today (a discontinued vehicle shown as on sale, a stale generation) before adding new ones. Sourced over complete: an unverified number stays out rather than going in as a guess.
 
 ## Repo law
-Read before touching data: `README.md` (schema, data-file map, Web Research Guide), `scripts/passion-score-methodology.md`, `.claude/agents/researcher.md`.
-
-## Repo lore
-- An ended generation's `price` is typical used value, not its last MSRP (README Scales).
-- Never fill specs from model memory; every number traces to a fetched or searched source.
-- CarsDirect and KBB new-car prices include destination; cars.com trim tables and maker configurators do not. Back destination out before comparing.
-- WebSearch has one budget per session, shared with every subagent (200 calls). A broad audit spends it; brief research lanes to WebFetch (CarsDirect, cars.com, Wikipedia, EPA/NHTSA APIs, media.stellantisnorthamerica.com) first.
+`AGENTS.md`: what to read before touching data, and the repo's lore. A repo-bound lesson goes there, not here.
