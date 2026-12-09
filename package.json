@@ -3,6 +3,7 @@
   "private": true,
   "version": "0.0.1",
   "type": "module",
+  "packageManager": "pnpm@12.28.0",
   "scripts": {
     "dev": "vite",
     "build": "vite build",
@@ -12,16 +13,16 @@
     "calc:offroad": "node scripts/calculate-offroad-scores.mjs",
     "calc:performance": "node scripts/calculate-performance-scores.mjs",
     "calc:passion": "node scripts/calculate-passion-scores.mjs",
-    "calc:all": "npm run calc:offroad && npm run calc:performance && npm run calc:luxury && npm run calc:passion",
+    "calc:all": "pnpm run calc:offroad && pnpm run calc:performance && pnpm run calc:luxury && pnpm run calc:passion",
     "apply:specs": "node scripts/update-vehicle-specs.mjs",
     "apply:updates": "node scripts/apply-verified-updates.mjs",
     "apply:gen": "node scripts/apply-generation-data.mjs",
     "apply:size": "node scripts/apply-size-data.mjs",
     "apply:body": "node scripts/apply-body-data.mjs",
-    "apply:all": "npm run apply:specs && npm run apply:updates && npm run apply:gen && npm run apply:size && npm run apply:body && npm run calc:all",
+    "apply:all": "pnpm run apply:specs && pnpm run apply:updates && pnpm run apply:gen && pnpm run apply:size && pnpm run apply:body && pnpm run calc:all",
     "test": "vitest run",
     "test:watch": "vitest",
-    "precommit": "npm run validate && npm run test",
+    "precommit": "pnpm run validate && pnpm run test",
     "prepare": "husky"
   },
   "dependencies": {
